@@ -96,12 +96,6 @@ export const feeds: FeedDefinition[] = [
     transform: articleAwareTransformer(),
   },
   {
-    id: "planet-mysql",
-    name: "Planet MySQL",
-    source: { type: "rss", url: "https://planet.mysql.com/rss20.xml" },
-    transform: articleAwareTransformer(),
-  },
-  {
     id: "python-insider",
     name: "Python Insider",
     source: { type: "rss", url: "https://blog.python.org/rss.xml" },
